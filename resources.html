@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Privacy - Resources</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>AI PRIVACY</h1>
+    <p>Protecting Personal Information When Using AI Tools</p>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="content.html">Learn More</a>
+    <a href="resources.html">Resources</a>
+</nav>
+<main class="page2">
+    <div class="page2-hero">
+        <h2>Tutorials, Safety Tips, and References</h2>
+        <p>Practical steps, real cases, and the sources behind this website.</p>
+    </div>
+
+    <h2>1. Tutorial: Remove Private Details Before You Prompt</h2>
+    <p>You can still get useful help from an AI tool after replacing real details with placeholders. The example below uses made-up information.</p>
+    <div class="unsafe">
+        <h3>BEFORE (UNSAFE)</h3>
+        <p>"My name is Maria Santos and I live at 123 Sample Street. Help me write a complaint to my bank about the charge on my card ending in 4417."</p>
+    </div>
+    <div class="safe">
+        <h3>AFTER (SAFE)</h3>
+        <p>"Help me write a complaint to my bank about an unauthorized charge on my card. Use [NAME] and [ADDRESS] as placeholders."</p>
+        <p>The AI can still draft the letter, and you fill in the real details yourself afterward.</p>
+    </div>
+    <ol>
+        <li>Write your draft in a notes app first.</li>
+        <li>Find names, addresses, ID numbers, account numbers, and dates tied to a person.</li>
+        <li>Replace each one with a placeholder such as [NAME] or [ACCOUNT NUMBER].</li>
+        <li>Send only the cleaned version to the AI tool.</li>
+        <li>Put the real details back in yourself after you get the response.</li>
+    </ol>
+
+    <h2>2. Tutorial: Check Your Privacy Settings</h2>
+    <div class="info-card">
+        <h3>ChatGPT</h3>
+        <p>Click your profile icon, open Settings, go to Data Controls, and turn off "Improve the model for everyone." Your chats still appear in your history but are not used to train ChatGPT. For sensitive questions, use a Temporary Chat: it is not used to train models and is deleted from OpenAI's systems after 30 days, although it may be reviewed to monitor for abuse<sup><a href="#ref-2">[2]</a></sup>.</p>
+        <h3>Gemini</h3>
+        <p>Open Gemini's activity settings and review the Keep Activity setting. Google says it may still use chats to respond to you and to protect users, including with human reviewers, even when Keep Activity is off. Chats that human reviewers have already seen are kept even if you delete your activity<sup><a href="#ref-3">[3]</a></sup>.</p>
+        <h3>School or Work Accounts</h3>
+        <p>OpenAI says its Team, Enterprise, and Edu plans offer additional data controls<sup><a href="#ref-2">[2]</a></sup>. If your school gives you an AI account, ask what data controls apply to it.</p>
+    </div>
+    <p>Menus and setting names change, so check each tool's current help page.</p>
+
+    <h2>3. Safety Tips and Best Practices</h2>
+    <ul>
+        <li>Treat every prompt as something that could be stored or read by a person. Google asks users not to enter anything confidential that they would not want a reviewer to see<sup><a href="#ref-3">[3]</a></sup>.</li>
+        <li>Protect the account itself with a unique password and multifactor authentication, so a stolen password alone is not enough<sup><a href="#ref-6">[6]</a></sup>.</li>
+        <li>Do not upload IDs, bank statements, medical records, or other confidential documents unless you are authorized to.</li>
+        <li>Delete old chats you no longer need, but remember that deleting does not remove chats a reviewer has already seen<sup><a href="#ref-3">[3]</a></sup>.</li>
+        <li>Check AI answers before you use them. AI tools can be wrong.</li>
+        <li>If you think your personal information was stolen, the U.S. Federal Trade Commission points victims to IdentityTheft.gov for reporting and recovery steps<sup><a href="#ref-8">[8]</a></sup>.</li>
+    </ul>
+
+    <h2>4. Case Examples</h2>
+    <div class="info-card">
+        <h3>Case 1: ChatGPT bug (March 2023)</h3>
+        <p>A bug in an open-source library made ChatGPT show some users the chat titles of other active users. OpenAI later said the same bug may have exposed payment-related information of about 1.2% of ChatGPT Plus subscribers who were active during a nine-hour window<sup><a href="#ref-4">[4]</a></sup>.</p>
+        <p><strong>Lesson:</strong> anything stored by an AI service can be exposed by a mistake, so the safest private detail is the one you never enter.</p>
+        <h3>Case 2: Training data extraction research (2021)</h3>
+        <p>Researchers showed that they could make GPT-2 reveal hundreds of memorized text sequences from its training data, including names, phone numbers, and email addresses that had been published online<sup><a href="#ref-5">[5]</a></sup>.</p>
+        <p><strong>Lesson:</strong> AI models can memorize details from the text they learn from, which is another reason to keep private details out of prompts that may be used for training.</p>
+        <h3>Case 3: Student ID upload (hypothetical)</h3>
+        <p>This is an invented example, not a real event. A student uploads a photo of their school ID to ask what a printed code means. The photo shows their full name, photo, and ID number.</p>
+        <p><strong>Lesson:</strong> ask the question without the document, for example "What might an ID code with this format mean?", or cover the private details first.</p>
+    </div>
+
+    <h2>5. Checklist Before You Press Send</h2>
+    <ul>
+        <li>Does my message include a name, address, ID number, password, or account number?</li>
+        <li>Would I be comfortable if a stranger read this?</li>
+        <li>Can I use a placeholder instead of the real detail?</li>
+        <li>Is this tool or account approved for my school or work document?</li>
+        <li>Have I checked the training and history settings?</li>
+    </ul>
+
+    <h2>References</h2>
+    <p>Websites accessed December 2026.</p>
+    <ol>
+        <li id="ref-1">OpenAI. <a href="https://help.openai.com/en/articles/7842364">How ChatGPT and our foundation models are developed</a>. OpenAI Help Center.</li>
+        <li id="ref-2">OpenAI. <a href="https://help.openai.com/en/articles/7730893">Data Controls FAQ</a>. OpenAI Help Center.</li>
+        <li id="ref-3">Google. <a href="https://support.google.com/gemini/answer/13594961">Gemini Apps Privacy Hub</a>. Gemini Apps Help.</li>
+        <li id="ref-4">OpenAI. <a href="https://openai.com/index/march-20-chatgpt-outage/">March 20 ChatGPT outage: Here's what happened</a> (March 24, 2023).</li>
+        <li id="ref-5">Carlini, N., et al. (2021). <a href="https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting">Extracting Training Data from Large Language Models</a>. 30th USENIX Security Symposium.</li>
+        <li id="ref-6">Cybersecurity and Infrastructure Security Agency. <a href="https://www.cisa.gov/secure-our-world/turn-mfa">Secure Our World: Turn On MFA</a>.</li>
+        <li id="ref-7">National Institute of Standards and Technology. <a href="https://csrc.nist.gov/glossary/term/personally_identifiable_information">Glossary: Personally Identifiable Information (PII)</a>, and <a href="https://csrc.nist.gov/publications/detail/sp/800-122/final">SP 800-122, Guide to Protecting the Confidentiality of PII</a> (2010).</li>
+        <li id="ref-8">Federal Trade Commission. <a href="https://consumer.ftc.gov/consumer-alerts/2024/08/five-ways-keep-scammers-and-hackers-away">Five ways to keep scammers and hackers away</a> (August 2024).</li>
+    </ol>
+</main>
+<footer>
+    <p>© 2026 AI Privacy | Learn to Use AI Safely</p>
+</footer>
+</body>
+</html>
